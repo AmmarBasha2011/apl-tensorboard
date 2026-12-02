@@ -1,0 +1,20 @@
+{
+  "name": "tensorboard",
+  "package": "tensorboard",
+  "version": "1.0.0",
+  "title": "مكتبة tensorboard — عرض مقاييس التدريب للغة APL",
+  "description": "عرض مقاييس التدريب. كلمات عربية للغة APL تلف حزمة tensorboard.",
+  "entry": "tensorboard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tensorboard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tensorboard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tensorboard"
+}
