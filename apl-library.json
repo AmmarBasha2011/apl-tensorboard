@@ -1,7 +1,7 @@
 {
   "name": "tensorboard",
   "package": "tensorboard",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة tensorboard — عرض مقاييس التدريب للغة APL",
   "description": "عرض مقاييس التدريب. كلمات عربية للغة APL تلف حزمة tensorboard.",
   "entry": "tensorboard_funcs.py",
